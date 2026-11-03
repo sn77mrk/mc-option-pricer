@@ -1,0 +1,26 @@
+convergence done
+coverage {'seeds': 1000, 'paths_each': 10000, 'coverage': 0.94}
+asian done
+american done
+hedging done
+performance done
+{
+ "ci_coverage": {
+  "seeds": 1000,
+  "paths_each": 10000,
+  "coverage": 0.94
+ },
+ "hedging_slope": -0.48367968623854085
+}
+plain                  price 10.4579  se 0.01474  VRF 1.0
+antithetic             price 10.4583  se 0.01040  VRF 2.0
+control variate        price 10.4539  se 0.00561  VRF 6.9
+antithetic + control   price 10.4524  se 0.00275  VRF 28.7
+Python loop                              3,457,356 paths/s  (1x Python, 0.0x NumPy)
+NumPy (vectorised)                       87,631,458 paths/s  (25x Python, 1.0x NumPy)
+C++ 1 thread, std::normal_distribution   40,091,576 paths/s  (12x Python, 0.5x NumPy)
+C++ 1 thread, ziggurat                   96,066,478 paths/s  (28x Python, 1.1x NumPy)
+C++ 2 threads, ziggurat                  188,779,236 paths/s  (55x Python, 2.2x NumPy)
+C++ 4 threads, ziggurat                  366,782,491 paths/s  (106x Python, 4.2x NumPy)
+C++ 8 threads, ziggurat                  430,936,779 paths/s  (125x Python, 4.9x NumPy)
+C++ 11 threads, ziggurat                 594,729,212 paths/s  (172x Python, 6.8x NumPy)
